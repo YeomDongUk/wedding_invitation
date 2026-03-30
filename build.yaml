@@ -1,0 +1,12 @@
+targets:
+  $default:
+    sources:
+      - pubspec.yaml
+      - $package$
+      - lib/**
+    builders:
+      flutter_gen_runner:
+        options:
+          output: lib/assets
+          line_length: 160
+
