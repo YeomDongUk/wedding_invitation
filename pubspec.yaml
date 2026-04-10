@@ -19,7 +19,7 @@ publish_to: 'none' # Remove this line if you wish to publish to pub.dev
 version: 1.0.0+1
 
 environment:
-  sdk: '>=3.4.0 <4.0.0'
+  sdk: '>=3.9.0 <4.0.0'
 
 # Dependencies specify other packages that your package needs in order to work.
 # To automatically upgrade your package dependencies to the latest versions
@@ -36,6 +36,10 @@ dependencies:
   url_launcher: ^6.3.2
   flutter_naver_map_web:
       path: '../flutter_naver_map_web'
+  web: ^1.1.1
+  supabase_flutter: ^2.0.0
+  uuid: ^4.0.0
+  file_picker: ^8.0.0
 
 dev_dependencies:
   flutter_test:
@@ -43,6 +47,7 @@ dev_dependencies:
   build_runner: ^2.12.2
   flutter_gen_runner: ^5.3.1
   go_router_builder: ^4.2.1
+  very_good_analysis: ^10.2.0
 
   # The "flutter_lints" package below contains a set of recommended lints to
   # encourage good coding practices. The lint set provided by the package is
@@ -65,6 +70,25 @@ flutter:
   assets:
     - assets/image/main/
     - assets/image/bread_map/
+    - assets/image/bus_info/
+
+  fonts:
+    - family: NanumMyeongjo
+      fonts:
+        - asset: assets/font/NanumMyeongjo.ttf
+        - asset: assets/font/NanumMyeongjoBold.ttf
+          weight: 700
+        - asset: assets/font/NanumMyeongjoExtraBold.ttf
+          weight: 800
+    - family: NanumGangBuJangNimCe
+      fonts:
+        - asset: assets/font/NanumGangBuJangNimCe.ttf
+    - family: NanumGangInHanWiRo
+      fonts:
+        - asset: assets/font/NanumGangInHanWiRo.ttf
+    - family: ZenSerif
+      fonts:
+        - asset: assets/font/ZEN-SERIF-TTF-Regular.ttf
 
   # An image asset can refer to one or more resolution-specific "variants", see
   # https://flutter.dev/to/resolution-aware-images

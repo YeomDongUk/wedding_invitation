@@ -1,7 +1,8 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_naver_map_web/flutter_naver_map_web.dart';
 import 'package:url_launcher/url_launcher.dart';
-import 'package:wedding_invitation/common/bread_market.dart';
 
 class NaverMapWidget extends StatelessWidget {
   const NaverMapWidget({
@@ -9,11 +10,15 @@ class NaverMapWidget extends StatelessWidget {
     this.lat = 36.346404,
     this.lng = 127.3840937,
     this.zoom = 14,
+    this.places = const [],
+    this.zoomControl = false,
   });
 
   final double lat;
   final double lng;
   final int zoom;
+  final List<Place> places;
+  final bool zoomControl;
 
   @override
   Widget build(BuildContext context) {
@@ -22,11 +27,10 @@ class NaverMapWidget extends StatelessWidget {
       initialLatitude: lat,
       initialLongitude: lng,
       initialZoom: zoom,
-      zoomControl: true,
-      mapDataControl: true,
+      zoomControl: zoomControl,
       onMarkerClick: (place) {
         final url = place.description;
-        if (url != null) launchUrl(Uri.parse(url));
+        if (url != null) unawaited(launchUrl(Uri.parse(url)));
       },
       places: [
         const Place(
@@ -44,7 +48,7 @@ class NaverMapWidget extends StatelessWidget {
             height: 40,
           ),
         ),
-        ...BreadMarket.naverPlaces(),
+        ...places,
       ],
     );
   }

@@ -17,6 +17,9 @@ class $AssetsImageGen {
   /// Directory path: assets/image/bread_map
   $AssetsImageBreadMapGen get breadMap => const $AssetsImageBreadMapGen();
 
+  /// Directory path: assets/image/bus_info
+  $AssetsImageBusInfoGen get busInfo => const $AssetsImageBusInfoGen();
+
   /// Directory path: assets/image/main
   $AssetsImageMainGen get main => const $AssetsImageMainGen();
 }
@@ -55,100 +58,90 @@ class $AssetsImageBreadMapGen {
   List<AssetGenImage> get values => [content1, content2, content3, content4, content5, content6, content7, content8, content9];
 }
 
+class $AssetsImageBusInfoGen {
+  const $AssetsImageBusInfoGen();
+
+  /// File path: assets/image/bus_info/bus_info.png
+  AssetGenImage get busInfo => const AssetGenImage('assets/image/bus_info/bus_info.png');
+
+  /// List of all assets
+  List<AssetGenImage> get values => [busInfo];
+}
+
 class $AssetsImageMainGen {
   const $AssetsImageMainGen();
+
+  /// File path: assets/image/main/background.png
+  AssetGenImage get background => const AssetGenImage('assets/image/main/background.png');
+
+  /// File path: assets/image/main/bread_map.png
+  AssetGenImage get breadMap => const AssetGenImage('assets/image/main/bread_map.png');
+
+  /// File path: assets/image/main/bus_info.png
+  AssetGenImage get busInfo => const AssetGenImage('assets/image/main/bus_info.png');
+
+  /// File path: assets/image/main/calendar.png
+  AssetGenImage get calendar => const AssetGenImage('assets/image/main/calendar.png');
 
   /// File path: assets/image/main/content_0.png
   AssetGenImage get content0 => const AssetGenImage('assets/image/main/content_0.png');
 
-  /// File path: assets/image/main/content_1.png
-  AssetGenImage get content1 => const AssetGenImage('assets/image/main/content_1.png');
+  /// File path: assets/image/main/guest_book.png
+  AssetGenImage get guestBook => const AssetGenImage('assets/image/main/guest_book.png');
 
-  /// File path: assets/image/main/content_10_wife.png
-  AssetGenImage get content10Wife => const AssetGenImage('assets/image/main/content_10_wife.png');
+  /// File path: assets/image/main/kakao_map.png
+  AssetGenImage get kakaoMap => const AssetGenImage('assets/image/main/kakao_map.png');
 
-  /// File path: assets/image/main/content_11.png
-  AssetGenImage get content11 => const AssetGenImage('assets/image/main/content_11.png');
+  /// File path: assets/image/main/me_account.png
+  AssetGenImage get meAccount => const AssetGenImage('assets/image/main/me_account.png');
 
-  /// File path: assets/image/main/content_12_guestbook.png
-  AssetGenImage get content12Guestbook => const AssetGenImage('assets/image/main/content_12_guestbook.png');
+  /// File path: assets/image/main/mother_accout.png
+  AssetGenImage get motherAccout => const AssetGenImage('assets/image/main/mother_accout.png');
 
-  /// File path: assets/image/main/content_13_bus_info.png
-  AssetGenImage get content13BusInfo => const AssetGenImage('assets/image/main/content_13_bus_info.png');
-
-  /// File path: assets/image/main/content_14_bread_map.png
-  AssetGenImage get content14BreadMap => const AssetGenImage('assets/image/main/content_14_bread_map.png');
-
-  /// File path: assets/image/main/content_2_map.png
-  AssetGenImage get content2Map => const AssetGenImage('assets/image/main/content_2_map.png');
-
-  /// File path: assets/image/main/content_3.png
-  AssetGenImage get content3 => const AssetGenImage('assets/image/main/content_3.png');
-
-  /// File path: assets/image/main/content_4.png
-  AssetGenImage get content4 => const AssetGenImage('assets/image/main/content_4.png');
-
-  /// File path: assets/image/main/content_5_mother.png
-  AssetGenImage get content5Mother => const AssetGenImage('assets/image/main/content_5_mother.png');
-
-  /// File path: assets/image/main/content_6_me.png
-  AssetGenImage get content6Me => const AssetGenImage('assets/image/main/content_6_me.png');
-
-  /// File path: assets/image/main/content_7.png
-  AssetGenImage get content7 => const AssetGenImage('assets/image/main/content_7.png');
-
-  /// File path: assets/image/main/content_8_father_in_raw.png
-  AssetGenImage get content8FatherInRaw => const AssetGenImage('assets/image/main/content_8_father_in_raw.png');
-
-  /// File path: assets/image/main/content_9_mother_in_raw.png
-  AssetGenImage get content9MotherInRaw => const AssetGenImage('assets/image/main/content_9_mother_in_raw.png');
-
-  /// File path: assets/image/main/copied_father_in_raw.png
-  AssetGenImage get copiedFatherInRaw => const AssetGenImage('assets/image/main/copied_father_in_raw.png');
-
-  /// File path: assets/image/main/copied_me.png
-  AssetGenImage get copiedMe => const AssetGenImage('assets/image/main/copied_me.png');
-
-  /// File path: assets/image/main/copied_mother.png
-  AssetGenImage get copiedMother => const AssetGenImage('assets/image/main/copied_mother.png');
-
-  /// File path: assets/image/main/copied_mother_in_raw.png
-  AssetGenImage get copiedMotherInRaw => const AssetGenImage('assets/image/main/copied_mother_in_raw.png');
-
-  /// File path: assets/image/main/copied_wife.png
-  AssetGenImage get copiedWife => const AssetGenImage('assets/image/main/copied_wife.png');
+  /// File path: assets/image/main/naver_map.png
+  AssetGenImage get naverMap => const AssetGenImage('assets/image/main/naver_map.png');
 
   /// File path: assets/image/main/place_marker.png
   AssetGenImage get placeMarker => const AssetGenImage('assets/image/main/place_marker.png');
 
+  /// File path: assets/image/main/t_map.png
+  AssetGenImage get tMap => const AssetGenImage('assets/image/main/t_map.png');
+
+  /// File path: assets/image/main/wedding_date.png
+  AssetGenImage get weddingDate => const AssetGenImage('assets/image/main/wedding_date.png');
+
   /// File path: assets/image/main/wedding_hall_marker.png
   AssetGenImage get weddingHallMarker => const AssetGenImage('assets/image/main/wedding_hall_marker.png');
 
+  /// File path: assets/image/main/wife_account.png
+  AssetGenImage get wifeAccount => const AssetGenImage('assets/image/main/wife_account.png');
+
+  /// File path: assets/image/main/wife_father_account.png
+  AssetGenImage get wifeFatherAccount => const AssetGenImage('assets/image/main/wife_father_account.png');
+
+  /// File path: assets/image/main/wife_mother_account.png
+  AssetGenImage get wifeMotherAccount => const AssetGenImage('assets/image/main/wife_mother_account.png');
+
   /// List of all assets
   List<AssetGenImage> get values => [
-        content0,
-        content1,
-        content10Wife,
-        content11,
-        content12Guestbook,
-        content13BusInfo,
-        content14BreadMap,
-        content2Map,
-        content3,
-        content4,
-        content5Mother,
-        content6Me,
-        content7,
-        content8FatherInRaw,
-        content9MotherInRaw,
-        copiedFatherInRaw,
-        copiedMe,
-        copiedMother,
-        copiedMotherInRaw,
-        copiedWife,
-        placeMarker,
-        weddingHallMarker
-      ];
+    background,
+    breadMap,
+    busInfo,
+    calendar,
+    content0,
+    guestBook,
+    kakaoMap,
+    meAccount,
+    motherAccout,
+    naverMap,
+    placeMarker,
+    tMap,
+    weddingDate,
+    weddingHallMarker,
+    wifeAccount,
+    wifeFatherAccount,
+    wifeMotherAccount,
+  ];
 }
 
 class Assets {
@@ -158,12 +151,7 @@ class Assets {
 }
 
 class AssetGenImage {
-  const AssetGenImage(
-    this._assetName, {
-    this.size,
-    this.flavors = const {},
-    this.animation,
-  });
+  const AssetGenImage(this._assetName, {this.size, this.flavors = const {}, this.animation});
 
   final String _assetName;
 
@@ -224,15 +212,8 @@ class AssetGenImage {
     );
   }
 
-  ImageProvider provider({
-    AssetBundle? bundle,
-    String? package,
-  }) {
-    return AssetImage(
-      _assetName,
-      bundle: bundle,
-      package: package,
-    );
+  ImageProvider provider({AssetBundle? bundle, String? package}) {
+    return AssetImage(_assetName, bundle: bundle, package: package);
   }
 
   String get path => _assetName;
@@ -241,11 +222,7 @@ class AssetGenImage {
 }
 
 class AssetGenImageAnimation {
-  const AssetGenImageAnimation({
-    required this.isAnimation,
-    required this.duration,
-    required this.frames,
-  });
+  const AssetGenImageAnimation({required this.isAnimation, required this.duration, required this.frames});
 
   final bool isAnimation;
   final Duration duration;

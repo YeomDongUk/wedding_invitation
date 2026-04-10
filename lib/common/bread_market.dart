@@ -1,6 +1,6 @@
 import 'package:flutter_naver_map_web/flutter_naver_map_web.dart';
 
-enum BreadMarketType { sungsim, colmar, mongsim, coldButter, harehare }
+enum BreadMarketType { sungsim, colmar, mongsim, coldButter, harehare, quedepain }
 
 class BreadMarket {
   final String id;
@@ -20,23 +20,24 @@ class BreadMarket {
   });
 
   static NaverMarkerIcon _icon(String label) => NaverMarkerIcon.fromHtml(
-        content: '''
+    content:
+        '''
         <div style="text-align:center;">
           <img src="assets/image/main/place_marker.png" width="30" height="35"/>
           <div style="font-size:12px; margin-top:4px;">$label</div>
         </div>''',
-        width: 40,
-        height: 40,
-      );
+    width: 40,
+    height: 40,
+  );
 
   static Place _place(BreadMarket m) => Place(
-        id: m.id,
-        latitude: m.lat,
-        longitude: m.lng,
-        name: m.name,
-        description: m.url,
-        markerIcon: _icon(m.name),
-      );
+    id: m.id,
+    latitude: m.lat,
+    longitude: m.lng,
+    name: m.name,
+    description: m.url,
+    markerIcon: _icon(m.name),
+  );
 
   static String _naverUrl(String sid) => 'https://map.naver.com/p/entry/place/$sid';
 
@@ -137,9 +138,25 @@ class BreadMarket {
       market: BreadMarketType.harehare,
       url: _naverUrl('37883270'),
     ),
+    BreadMarket(
+      id: 'quedepain_dunsan',
+      name: '꾸드뱅베이커스하우스',
+      lat: 36.3507369,
+      lng: 127.3798163,
+      market: BreadMarketType.quedepain,
+      url: _naverUrl('1280150589'),
+    ),
+    BreadMarket(
+      id: 'quedepain_jijok',
+      name: '꾸드뱅베이커리',
+      lat: 36.3867622,
+      lng: 127.3087484,
+      market: BreadMarketType.quedepain,
+      url: _naverUrl('37865853'),
+    ),
   ];
 
-  static List<Place> naverPlaces() => places.map(_place).toList();
+  static List<Place> get naverPlaces => places.map(_place).toList();
 
   static List<Place> byType(BreadMarketType type) => places.where((e) => e.market == type).map(_place).toList();
 }
