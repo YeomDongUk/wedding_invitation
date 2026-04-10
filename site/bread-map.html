@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>빵지도</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.style.setProperty('--s', Math.min(1, innerWidth / 1125))</script>
+  <style>
+    .bread-wrap { background: #ebe5d6; max-width: 1125px; margin: 0 auto; min-height: 100dvh; }
+    .bread-map { width: 100%; aspect-ratio: 1125 / 688; }
+  </style>
+</head>
+<body>
+
+<div class="bread-wrap">
+  <img class="full" src="assets/image/bread_map/content_1.png" alt="">
+  <div style="padding-top:calc(60/1125*100%); background:#ebe5d6"></div>
+  <div id="bread-map" class="bread-map"></div>
+  <div style="padding-top:calc(60/1125*100%); background:#ebe5d6"></div>
+  <img class="full bread-btn" src="assets/image/bread_map/content_3.png" data-type="quedepain" alt="quedepain">
+  <img class="full bread-btn" src="assets/image/bread_map/content_4.png" data-type="harehare" alt="harehare">
+  <img class="full bread-btn" src="assets/image/bread_map/content_5.png" data-type="coldButter" alt="coldButter">
+  <img class="full bread-btn" src="assets/image/bread_map/content_6.png" data-type="mongsim" alt="mongsim">
+  <img class="full bread-btn" src="assets/image/bread_map/content_7.png" data-type="colmar" alt="colmar">
+  <img class="full bread-btn" src="assets/image/bread_map/content_8.png" data-type="sungsim" alt="sungsim">
+  <div style="padding-top:calc(120/1125*100%); background:#ebe5d6"></div>
+</div>
+
+<script src="https://oapi.map.naver.com/openapi/v3/maps.js?ncpKeyId=fpjp3svq7b"></script>
+<script src="js/bread-map.js"></script>
+</body>
+</html>

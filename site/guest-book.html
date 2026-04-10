@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+  <title>축하의 한 마디</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.style.setProperty('--s', Math.min(1, innerWidth / 1125))</script>
+</head>
+<body>
+
+<div class="gb-page">
+  <!-- 고정 헤더 -->
+  <div class="gb-header" id="gb-header">
+    <span class="zen c-primary stroke" style="font-size:calc(var(--s)*55px)">· 축하의 한 마디 ·</span>
+  </div>
+
+  <!-- 메시지 목록 -->
+  <div class="gb-messages" id="messages"></div>
+
+  <!-- 입력창 -->
+  <div class="gb-input-wrap">
+    <div class="gb-input-inner">
+      <input type="text" id="msg-input" placeholder="축하 메시지를 남겨주세요" autocomplete="off">
+      <button class="gb-send-btn" id="send-btn">&#10148;</button>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/guest-book.js"></script>
+</body>
+</html>

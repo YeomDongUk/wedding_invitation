@@ -2,7 +2,21 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
-## Commands
+## Commands (HTML version — site/)
+
+```bash
+# 로컬 개발 (assets 심링크 필요)
+ln -s ../assets site/assets   # 최초 1회
+cd site && python3 -m http.server 8080
+
+# dev 배포 (guest-book.js에서 TABLE='messages_dev')
+firebase hosting:channel:deploy dev
+
+# prod 배포 (guest-book.js에서 TABLE='messages'로 변경 후)
+firebase deploy --only hosting
+```
+
+## Commands (Flutter version — legacy)
 
 ```bash
 # 개발 실행

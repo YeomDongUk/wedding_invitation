@@ -46,3 +46,6 @@ app.*.map.json
 
 # FVM Version Cache
 .fvm/
+
+# Site assets symlink (use `ln -s ../assets site/assets` for local dev)
+site/assets
