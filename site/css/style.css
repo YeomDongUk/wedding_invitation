@@ -75,8 +75,10 @@ details.tile summary::-webkit-details-marker { display: none; }
 
 details.tile summary .arrow {
   transition: transform 0.25s ease;
-  font-size: calc(var(--s) * 40px);
-  line-height: 1;
+  display: inline-block;
+  vertical-align: middle;
+  width: clamp(12px, calc(var(--s) * 16px), 16px);
+  height: clamp(10px, calc(var(--s) * 14px), 14px);
 }
 
 details.tile[open] summary .arrow { transform: rotate(180deg); }
