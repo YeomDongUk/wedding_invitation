@@ -1,155 +1,325 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ko">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>결혼식에 초대합니다 — 염동욱 ♡ 박혜민</title>
-  <link rel="stylesheet" href="css/style.css">
-  <script>document.documentElement.style.setProperty('--s', Math.min(1, innerWidth / 1125))</script>
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>결혼식에 초대합니다 — 염동욱 ♡ 박혜민</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script>
+      document.documentElement.style.setProperty(
+        "--s",
+        Math.min(1, innerWidth / 1125),
+      );
+    </script>
+  </head>
+  <body>
+    <div
+      class="wrap"
+      style="
+        background: url(assets/image/main/background.png) top center/100% auto
+          no-repeat;
+      "
+    >
+      <img class="full" src="assets/image/main/content_0.png" alt="" />
+      <img class="full" src="assets/image/main/calendar.png" alt="" />
 
-<div class="wrap" style="background:url(assets/image/main/background.png) top center/100% auto no-repeat">
+      <!-- 인용구 -->
+      <div style="padding-top: calc(255 / 1125 * 100%)"></div>
+      <p
+        class="zen c-primary text-center stroke"
+        style="font-size: calc(var(--s) * 63.5px)"
+      >
+        ·
+      </p>
+      <p
+        class="zen c-primary text-center stroke"
+        style="
+          font-size: calc(var(--s) * 46.6px);
+          letter-spacing: calc(var(--s) * 1.66px);
+          line-height: 1.8;
+        "
+      >
+        내가 좋아하는 사람이<br />나를 좋아해 주는 건 기적이란다.
+      </p>
+      <div style="padding-top: calc(35 / 1125 * 100%)"></div>
+      <p
+        class="zen c-primary text-center"
+        style="
+          font-size: calc(var(--s) * 36.2px);
+          letter-spacing: calc(var(--s) * 1.25px);
+        "
+      >
+        - 어린왕자 中 -
+      </p>
+      <div style="padding-top: calc(48.3 / 1125 * 100%)"></div>
+      <p
+        class="nanum c-dark text-center"
+        style="
+          font-size: calc(var(--s) * 34.7px);
+          letter-spacing: calc(var(--s) * -0.59px);
+        "
+      >
+        우리의 기적이 서로의 일상이 되는 날, 소중한 발걸음으로 축복해 주세요.
+      </p>
 
-  <img class="full" src="assets/image/main/content_0.png" alt="">
-  <img class="full" src="assets/image/main/calendar.png" alt="">
+      <!-- 예식일 -->
+      <div style="padding-top: calc(292.4 / 1125 * 100%)"></div>
+      <img
+        class="full"
+        src="assets/image/main/wedding_date.png"
+        alt=""
+        style="padding: 0 calc(20 / 1125 * 100%)"
+      />
+      <div style="padding-top: calc(35 / 1125 * 100%)"></div>
+      <p
+        class="nanum c-primary text-center"
+        style="font-weight: 700; font-size: calc(var(--s) * 36px)"
+      >
+        <span style="letter-spacing: calc(var(--s) * 7.92px)"
+          >대전 라포르테 웨딩홀 5층 |</span
+        >
+        <span style="letter-spacing: calc(var(--s) * 2.88px)"
+          >&nbsp; 12시 10분</span
+        >
+      </p>
 
-  <!-- 인용구 -->
-  <div style="padding-top:calc(255/1125*100%)"></div>
-  <p class="zen c-primary text-center stroke" style="font-size:calc(var(--s)*63.5px)">·</p>
-  <p class="zen c-primary text-center stroke" style="font-size:calc(var(--s)*46.6px); letter-spacing:calc(var(--s)*1.66px); line-height:1.8">
-    내가 좋아하는 사람이<br>나를 좋아해 주는 건 기적이란다.
-  </p>
-  <div style="padding-top:calc(35/1125*100%)"></div>
-  <p class="zen c-primary text-center" style="font-size:calc(var(--s)*36.2px); letter-spacing:calc(var(--s)*1.25px)">- 어린왕자 中 -</p>
-  <div style="padding-top:calc(48.3/1125*100%)"></div>
-  <p class="nanum c-dark text-center" style="font-size:calc(var(--s)*34.7px); letter-spacing:calc(var(--s)*-0.59px)">
-    우리의 기적이 서로의 일상이 되는 날, 소중한 발걸음으로 축복해 주세요.
-  </p>
+      <!-- 오시는 길 -->
+      <div style="padding-top: calc(308.3 / 1125 * 100%)"></div>
+      <p
+        class="zen c-primary text-center stroke"
+        style="font-size: calc(var(--s) * 55px)"
+      >
+        · 오시는 길 ·
+      </p>
+      <div style="padding-top: calc(45.7 / 1125 * 100%)"></div>
+      <div id="main-map" class="map-box"></div>
+      <div style="padding-top: calc(33 / 1125 * 100%)"></div>
+      <div class="map-links">
+        <a href="https://naver.me/5l7kdtR8" target="_blank"
+          ><img src="assets/image/main/naver_map.png" alt="네이버 지도"
+        /></a>
+        <a href="https://tmap.life/6559def2" target="_blank"
+          ><img src="assets/image/main/t_map.png" alt="T맵"
+        /></a>
+        <a href="https://kko.to/0X_jqWNsno" target="_blank"
+          ><img src="assets/image/main/kakao_map.png" alt="카카오맵"
+        /></a>
+      </div>
 
-  <!-- 예식일 -->
-  <div style="padding-top:calc(292.4/1125*100%)"></div>
-  <img class="full" src="assets/image/main/wedding_date.png" alt="" style="padding:0 calc(20/1125*100%)">
-  <div style="padding-top:calc(35/1125*100%)"></div>
-  <p class="nanum c-primary text-center" style="font-weight:700; font-size:calc(var(--s)*36px)">
-    <span style="letter-spacing:calc(var(--s)*7.92px)">대전 라포르테 웨딩홀 5층 |</span>
-    <span style="letter-spacing:calc(var(--s)*2.88px)">&nbsp; 12시 10분</span>
-  </p>
+      <!-- 교통편 -->
+      <div style="padding-top: calc(156.2 / 1125 * 100%)"></div>
+      <details class="tile">
+        <summary>
+          버스
+          <svg
+            class="arrow"
+            viewBox="0 0 16 14"
+            fill="currentColor"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <polygon points="8,14 0,0 16,0" />
+          </svg>
+        </summary>
+        <div class="tile-body">
+          탄방동 1번 출구, 국민연금 대전지사에서 하차<br />
+          간선버스&nbsp;&nbsp; 104 · 105 · 706<br />
+          지선버스&nbsp;&nbsp; 618
+        </div>
+      </details>
+      <div style="padding-top: calc(28.4 / 1125 * 100%)"></div>
+      <details class="tile">
+        <summary>
+          지하철
+          <svg
+            class="arrow"
+            viewBox="0 0 16 14"
+            fill="currentColor"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <polygon points="8,14 0,0 16,0" />
+          </svg>
+        </summary>
+        <div class="tile-body">
+          대전 지하철 1호선 탄방역 2번 출구 전방 50m 좌측에 위치
+        </div>
+      </details>
+      <div style="padding-top: calc(28.4 / 1125 * 100%)"></div>
+      <details class="tile">
+        <summary>
+          주차장 안내
+          <svg
+            class="arrow"
+            viewBox="0 0 16 14"
+            fill="currentColor"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <polygon points="8,14 0,0 16,0" />
+          </svg>
+        </summary>
+        <div class="tile-body">본관 지하 1 · 2층 및 지상 1층 주차장 이용</div>
+      </details>
 
-  <!-- 오시는 길 -->
-  <div style="padding-top:calc(308.3/1125*100%)"></div>
-  <p class="zen c-primary text-center stroke" style="font-size:calc(var(--s)*55px)">· 오시는 길 ·</p>
-  <div style="padding-top:calc(45.7/1125*100%)"></div>
-  <div id="main-map" class="map-box"></div>
-  <div style="padding-top:calc(33/1125*100%)"></div>
-  <div class="map-links">
-    <a href="https://naver.me/5l7kdtR8" target="_blank"><img src="assets/image/main/naver_map.png" alt="네이버 지도"></a>
-    <a href="https://tmap.life/6559def2" target="_blank"><img src="assets/image/main/t_map.png" alt="T맵"></a>
-    <a href="https://kko.to/0X_jqWNsno" target="_blank"><img src="assets/image/main/kakao_map.png" alt="카카오맵"></a>
-  </div>
+      <!-- 마음 전하실 곳 -->
+      <div style="padding-top: calc(187.5 / 1125 * 100%)"></div>
+      <p
+        class="zen c-cream text-center stroke"
+        style="font-size: calc(var(--s) * 55px)"
+      >
+        · 마음 전하실 곳 ·
+      </p>
+      <div style="padding-top: calc(35 / 1125 * 100%)"></div>
+      <p
+        class="zen c-cream text-center"
+        style="font-size: calc(var(--s) * 35px); line-height: 1.8"
+      >
+        참석이 어려우신 분들을 위해 계좌번호를 안내해 드립니다.<br />
+        너그러운 마음으로 양해 부탁드립니다.
+      </p>
+      <div style="padding-top: calc(117.4 / 1125 * 100%)"></div>
 
-  <!-- 교통편 -->
-  <div style="padding-top:calc(156.2/1125*100%)"></div>
-  <details class="tile">
-    <summary>버스 <svg class="arrow" viewBox="0 0 16 14" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><polygon points="8,14 0,0 16,0"/></svg></summary>
-    <div class="tile-body">
-      탄방동 1번 출구, 국민연금 대전지사에서 하차<br>
-      간선버스&nbsp;&nbsp; 104 · 105 · 706<br>
-      지선버스&nbsp;&nbsp; 618
+      <details class="tile white">
+        <summary>
+          신랑측 계좌번호
+          <svg
+            class="arrow"
+            viewBox="0 0 16 14"
+            fill="currentColor"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <polygon points="8,14 0,0 16,0" />
+          </svg>
+        </summary>
+        <div class="tile-body">
+          <img
+            class="full account-img"
+            src="assets/image/main/father_account.png"
+            data-num=""
+            data-holder="염동욱 부"
+            alt=""
+          />
+          <div style="height: 2px"></div>
+          <img
+            class="full account-img"
+            src="assets/image/main/mother_account.png"
+            data-num=""
+            data-holder="염동욱 모"
+            alt=""
+          />
+          <div style="height: 2px"></div>
+          <img
+            class="full account-img"
+            src="assets/image/main/me_account.png"
+            data-num="3333023376300"
+            data-holder="염동욱"
+            alt=""
+          />
+        </div>
+      </details>
+      <div style="padding-top: calc(82.5 / 1125 * 100%)"></div>
+      <details class="tile white">
+        <summary>
+          신부측 계좌번호
+          <svg
+            class="arrow"
+            viewBox="0 0 16 14"
+            fill="currentColor"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <polygon points="8,14 0,0 16,0" />
+          </svg>
+        </summary>
+        <div class="tile-body">
+          <img
+            class="full account-img"
+            src="assets/image/main/wife_mother_account.png"
+            data-num="70991020174307"
+            data-holder="박종운"
+            alt=""
+          />
+          <div style="height: 2px"></div>
+          <img
+            class="full account-img"
+            src="assets/image/main/wife_father_account.png"
+            data-num="41291080909007"
+            data-holder="임미숙"
+            alt=""
+          />
+          <div style="height: 2px"></div>
+          <img
+            class="full account-img"
+            src="assets/image/main/wife_account.png"
+            data-num="3028910518291"
+            data-holder="박혜민"
+            alt=""
+          />
+        </div>
+      </details>
+
+      <!-- 하단 링크 -->
+      <div style="padding-top: calc(234 / 1125 * 100%)"></div>
+      <a href="bus-info.html"
+        ><img class="full" src="assets/image/main/bus_info.png" alt="버스 정보"
+      /></a>
+      <a href="guest-book.html"
+        ><img
+          class="full"
+          src="assets/image/main/guest_book.png"
+          alt="축하의 한마디"
+      /></a>
+      <div style="padding-top: calc(141 / 1125 * 100%)"></div>
+      <div style="padding: 0 calc(var(--s) * 64px)">
+        <a href="bread-map.html"
+          ><img class="full" src="assets/image/main/bread_map.png" alt="빵지도"
+        /></a>
+      </div>
+      <div style="padding-top: calc(105 / 1125 * 100%)"></div>
     </div>
-  </details>
-  <div style="padding-top:calc(28.4/1125*100%)"></div>
-  <details class="tile">
-    <summary>지하철 <svg class="arrow" viewBox="0 0 16 14" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><polygon points="8,14 0,0 16,0"/></svg></summary>
-    <div class="tile-body">대전 지하철 1호선 탄방역 2번 출구 전방 50m 좌측에 위치</div>
-  </details>
-  <div style="padding-top:calc(28.4/1125*100%)"></div>
-  <details class="tile">
-    <summary>주차장 안내 <svg class="arrow" viewBox="0 0 16 14" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><polygon points="8,14 0,0 16,0"/></svg></summary>
-    <div class="tile-body">본관 지하 1 · 2층 및 지상 1층 주차장 이용</div>
-  </details>
 
-  <!-- 마음 전하실 곳 -->
-  <div style="padding-top:calc(187.5/1125*100%)"></div>
-  <p class="zen c-cream text-center stroke" style="font-size:calc(var(--s)*55px)">· 마음 전하실 곳 ·</p>
-  <div style="padding-top:calc(35/1125*100%)"></div>
-  <p class="zen c-cream text-center" style="font-size:calc(var(--s)*35px); line-height:1.8">
-    참석이 어려우신 분들을 위해 계좌번호를 안내해 드립니다.<br>
-    너그러운 마음으로 양해 부탁드립니다.
-  </p>
-  <div style="padding-top:calc(117.4/1125*100%)"></div>
+    <div id="toast"></div>
 
-  <details class="tile white">
-    <summary>신랑측 계좌번호 <svg class="arrow" viewBox="0 0 16 14" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><polygon points="8,14 0,0 16,0"/></svg></summary>
-    <div class="tile-body">
-      <img class="full account-img" src="assets/image/main/mother_accout.png" data-num="110473553421" data-holder="김명숙" alt="">
-      <div style="height:2px"></div>
-      <img class="full account-img" src="assets/image/main/me_account.png" data-num="3333023376300" data-holder="염동욱" alt="">
-    </div>
-  </details>
-  <div style="padding-top:calc(82.5/1125*100%)"></div>
-  <details class="tile white">
-    <summary>신부측 계좌번호 <svg class="arrow" viewBox="0 0 16 14" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><polygon points="8,14 0,0 16,0"/></svg></summary>
-    <div class="tile-body">
-      <img class="full account-img" src="assets/image/main/wife_father_account.png" data-num="41291080909007" data-holder="임미숙" alt="">
-      <div style="height:2px"></div>
-      <img class="full account-img" src="assets/image/main/wife_mother_account.png" data-num="70991020174307" data-holder="박종운" alt="">
-      <div style="height:2px"></div>
-      <img class="full account-img" src="assets/image/main/wife_account.png" data-num="3028910518291" data-holder="박혜민" alt="">
-    </div>
-  </details>
+    <script src="https://oapi.map.naver.com/openapi/v3/maps.js?ncpKeyId=fpjp3svq7b"></script>
+    <script>
+      window.addEventListener("resize", function () {
+        document.documentElement.style.setProperty(
+          "--s",
+          Math.min(1, innerWidth / 1125),
+        );
+      });
 
-  <!-- 하단 링크 -->
-  <div style="padding-top:calc(234/1125*100%)"></div>
-  <a href="bus-info.html"><img class="full" src="assets/image/main/bus_info.png" alt="버스 정보"></a>
-  <a href="guest-book.html"><img class="full" src="assets/image/main/guest_book.png" alt="축하의 한마디"></a>
-  <div style="padding-top:calc(141/1125*100%)"></div>
-  <div style="padding:0 calc(var(--s)*64px)">
-    <a href="bread-map.html"><img class="full" src="assets/image/main/bread_map.png" alt="빵지도"></a>
-  </div>
-  <div style="padding-top:calc(105/1125*100%)"></div>
+      window.addEventListener("load", function () {
+        var map = new naver.maps.Map("main-map", {
+          center: new naver.maps.LatLng(36.346404, 127.3840937),
+          zoom: 14,
+          zoomControl: false,
+        });
+        new naver.maps.Marker({
+          position: new naver.maps.LatLng(36.346404, 127.3840937),
+          map: map,
+          icon: {
+            content:
+              '<div style="text-align:center"><img src="assets/image/main/wedding_hall_marker.png" width="30" height="35"><div style="font-size:12px;margin-top:4px">라포르테<br>웨딩홀</div></div>',
+            size: new naver.maps.Size(70, 60),
+            anchor: new naver.maps.Point(35, 35),
+          },
+        });
+      });
 
-</div>
+      document.querySelectorAll(".account-img").forEach(function (img) {
+        img.addEventListener("click", function () {
+          navigator.clipboard.writeText(img.dataset.num).then(function () {
+            showToast(img.dataset.holder + " 계좌번호가 복사되었습니다");
+          });
+        });
+      });
 
-<div id="toast"></div>
-
-<script src="https://oapi.map.naver.com/openapi/v3/maps.js?ncpKeyId=fpjp3svq7b"></script>
-<script>
-window.addEventListener('resize', function() {
-  document.documentElement.style.setProperty('--s', Math.min(1, innerWidth / 1125));
-});
-
-window.addEventListener('load', function() {
-  var map = new naver.maps.Map('main-map', {
-    center: new naver.maps.LatLng(36.346404, 127.3840937),
-    zoom: 14,
-    zoomControl: false
-  });
-  new naver.maps.Marker({
-    position: new naver.maps.LatLng(36.346404, 127.3840937),
-    map: map,
-    icon: {
-      content: '<div style="text-align:center"><img src="assets/image/main/wedding_hall_marker.png" width="30" height="35"><div style="font-size:12px;margin-top:4px">라포르테<br>웨딩홀</div></div>',
-      size: new naver.maps.Size(70, 60),
-      anchor: new naver.maps.Point(35, 35)
-    }
-  });
-});
-
-document.querySelectorAll('.account-img').forEach(function(img) {
-  img.addEventListener('click', function() {
-    navigator.clipboard.writeText(img.dataset.num).then(function() {
-      showToast(img.dataset.holder + ' 계좌번호가 복사되었습니다');
-    });
-  });
-});
-
-function showToast(msg) {
-  var t = document.getElementById('toast');
-  t.textContent = msg;
-  t.classList.add('show');
-  setTimeout(function() { t.classList.remove('show'); }, 2000);
-}
-</script>
-</body>
+      function showToast(msg) {
+        var t = document.getElementById("toast");
+        t.textContent = msg;
+        t.classList.add("show");
+        setTimeout(function () {
+          t.classList.remove("show");
+        }, 2000);
+      }
+    </script>
+  </body>
 </html>
