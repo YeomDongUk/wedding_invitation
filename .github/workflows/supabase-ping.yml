@@ -2,7 +2,7 @@ name: Supabase Keep Alive
 
 on:
   schedule:
-    - cron: '0 0 * * 1,4'  # 월요일 + 목요일 (3~4일 간격)
+    - cron: '0 15 * * 0,3'  # 월요일 + 목요일 00:00 KST (= 일/수 15:00 UTC)
   workflow_dispatch:       # 수동 실행 가능
 
 jobs:
