@@ -2,7 +2,7 @@ name: Supabase Keep Alive
 
 on:
   schedule:
-    - cron: '0 0 * * 1'  # 매주 월요일 자정 (UTC)
+    - cron: '0 0 * * 1,4'  # 월요일 + 목요일 (3~4일 간격)
   workflow_dispatch:       # 수동 실행 가능
 
 jobs:
@@ -15,4 +15,4 @@ jobs:
             -H "apikey: ${{ secrets.SUPABASE_ANON_KEY }}" \
             -H "Authorization: Bearer ${{ secrets.SUPABASE_ANON_KEY }}" \
             "https://lnrhqjevrinwhscezgap.supabase.co/rest/v1/messages?limit=1" \
-            -o /dev/null -w "%{http_code}"
+            -o /dev/null -w "%{http_code}\n"

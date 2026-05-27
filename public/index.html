@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+  <title>모바일 청첩장</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { background: #000; display: flex; justify-content: center; }
+    .container { width: 100%; max-width: 500px; }
+    img { display: block; width: 100%; cursor: default; }
+    img.clickable { cursor: pointer; }
+
+    /* 복사 팝업 */
+    #popup {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.5);
+      z-index: 999;
+      justify-content: center;
+      align-items: center;
+    }
+    #popup.show { display: flex; }
+    #popup img { width: min(80vw, 360px); border-radius: 12px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <img src="images/main/content_0.webp" alt="">
+    <img src="images/main/content_1.webp" alt="">
+    <img src="images/main/content_2_map.webp" alt="" class="clickable"
+         onclick="open('https://naver.me/5l7kdtR8')">
+    <img src="images/main/content_3.webp" alt="">
+    <img src="images/main/content_4.webp" alt="">
+    <img src="images/main/content_5_mother.webp" alt="" class="clickable"
+         onclick="copyAccount('110473553421', 'images/main/copied_mother.webp')">
+    <img src="images/main/content_6_me.webp" alt="" class="clickable"
+         onclick="copyAccount('3333023376300', 'images/main/copied_me.webp')">
+    <img src="images/main/content_7.webp" alt="">
+    <img src="images/main/content_8_father_in_raw.webp" alt="" class="clickable"
+         onclick="copyAccount('3028910518291', 'images/main/copied_father_in_raw.webp')">
+    <img src="images/main/content_9_mother_in_raw.webp" alt="" class="clickable"
+         onclick="copyAccount('70990120174307', 'images/main/copied_mother_in_raw.webp')">
+    <img src="images/main/content_10_wife.webp" alt="" class="clickable"
+         onclick="copyAccount('41291080909007', 'images/main/copied_wife.webp')">
+    <img src="images/main/content_11.webp" alt="">
+    <img src="images/main/content_13_bus_info.webp" alt="">
+    <img src="images/main/content_12_guestbook.webp" alt="">
+    <img src="images/main/content_14_bread_map.webp" alt="" class="clickable"
+         onclick="location.href='bread_map.html'">
+  </div>
+
+  <!-- 계좌 복사 팝업 -->
+  <div id="popup" onclick="closePopup()">
+    <img id="popup-img" src="" alt="계좌 복사됨">
+  </div>
+
+  <script>
+    function copyAccount(account, imagePath) {
+      navigator.clipboard.writeText(account).then(() => {
+        const popup = document.getElementById('popup');
+        document.getElementById('popup-img').src = imagePath;
+        popup.classList.add('show');
+        setTimeout(closePopup, 2000);
+      }).catch(() => {
+        // fallback for older browsers
+        const el = document.createElement('textarea');
+        el.value = account;
+        document.body.appendChild(el);
+        el.select();
+        document.execCommand('copy');
+        document.body.removeChild(el);
+        const popup = document.getElementById('popup');
+        document.getElementById('popup-img').src = imagePath;
+        popup.classList.add('show');
+        setTimeout(closePopup, 2000);
+      });
+    }
+
+    function closePopup() {
+      document.getElementById('popup').classList.remove('show');
+    }
+  </script>
+</body>
+</html>
